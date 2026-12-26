@@ -4,6 +4,8 @@
 
 Systems Analysis and Development student at **Unisinos**, bridging **Information Security**, **AI agent orchestration**, and **high-performance backend architectures**.
 
+Nutrition graduate turned developer, with a special interest in healthcare data.
+
 ---
 
 ### 🚀 Current Focus
