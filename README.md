@@ -12,6 +12,8 @@ Systems Analysis and Development student at **Unisinos**, bridging **Information
 - 🔬 **Scientific Research (OmniSER Project):** Undergraduate researcher at **Unisinos** working on interoperable healthcare data hubs, Blockchain, Federated Learning, and smart LLM routing gateways built with **Python**, **FastAPI**, and **Groq API**.
 - 🤖 **AI Agents & Process Automation:** Designing intelligent agents and automated workflows using **Copilot Studio**, **Make**, and **n8n**.
 - ⚙️ **Backend & Performance Engineering:** Building containerized APIs, caching layers, and load-tested services.
+- 🧪 **LLM Security:** Planning **Agent Security Lab**, a project on how much prompt injection triage an AI agent can safely automate.
+- 📚 **Currently Learning:** Retrieval-Augmented Generation (RAG), embeddings, and vector databases with **LangChain**.
 
 ---
 
@@ -34,11 +36,19 @@ Systems Analysis and Development student at **Unisinos**, bridging **Information
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
 
 ---
 
 ### 📌 Highlighted Work
 
-- **[omniser-llm-controller](https://github.com/vinitomasi/omniser-llm-controller):** Smart API gateway and routing controller built with Python, FastAPI, and Groq LLM (Llama 3) for interoperable data orchestration in the OmniSER research project.
-- **[desafio-performance-api](https://github.com/vinitomasi/desafio-performance-api):** API performance benchmark built with Node.js, PostgreSQL, Redis caching, and Docker Compose to evaluate throughput and latency under load.
-- **[ads-projects](
+- **[Agent Security Lab](https://github.com/vinitomasi/agent-security-lab)** *(planning stage)*: Automated triage of prompt injection attacks with an orchestrator agent, RAG, and human review for the highest-risk cases. In collaboration with Carolina Pinheiro.
+- **[API Performance Challenge](https://github.com/vinitomasi/desafio-performance-api/tree/main/Vaga%20-%20Est%C3%A1gio%20Pesquisa%20e%20Inova%C3%A7%C3%A3o%202026)**: Ten measured optimization rounds on a Node.js and PostgreSQL API, using indexes, N+1 removal, materialized views, and Redis caching. Under the same load test, throughput rose from 2.76 to 60.17 req/s and p95 latency fell from 21.9 s to 0.9 s.
+- **OmniSER LLM Controller** *(private repository)*: Smart API gateway and routing controller built with Python, FastAPI, and Groq LLM (Llama 3) for interoperable data orchestration in the OmniSER research project.
+- **[Java Shopping Project](https://github.com/vinitomasi/Java-ProjetoShopping)**: Object-oriented Java project from my degree, modeling a shopping mall and its stores in four stages.
+
+---
+
+### 📫 Get in Touch
+
+[![Email](https://img.shields.io/badge/Email-vinicius.tomasi.silva%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:vinicius.tomasi.silva@gmail.com)
