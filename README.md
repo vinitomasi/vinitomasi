@@ -14,7 +14,7 @@ Nutrition graduate turned developer, with a special interest in healthcare data.
 - 🔬 **Scientific Research (OmniSER Project):** Undergraduate researcher at **Unisinos** working on interoperable healthcare data hubs, Blockchain, Federated Learning, and smart LLM routing gateways built with **Python**, **FastAPI**, and **Groq API**.
 - 🤖 **AI Agents & Process Automation:** Designing intelligent agents and automated workflows using **Copilot Studio**, **Make**, and **n8n**.
 - ⚙️ **Backend & Performance Engineering:** Building containerized APIs, caching layers, and load-tested services.
-- 🧪 **LLM Security:** Planning **Agent Security Lab**, a project on how much prompt injection triage an AI agent can safely automate.
+- 🧪 **LLM Security:** Building **Agent Security Lab**, a project on how much prompt injection triage an AI agent can safely automate.
 - 📚 **Currently Learning:** Retrieval-Augmented Generation (RAG), embeddings, and vector databases with **LangChain**.
 
 ---
@@ -44,7 +44,7 @@ Nutrition graduate turned developer, with a special interest in healthcare data.
 
 ### 📌 Highlighted Work
 
-- **[Agent Security Lab](https://github.com/vinitomasi/agent-security-lab)** *(planning stage)*: Automated triage of prompt injection attacks with an orchestrator agent, RAG, and human review for the highest-risk cases. In collaboration with Carolina Pinheiro.
+- **[Agent Security Lab](https://github.com/vinitomasi/agent-security-lab)** *(version 1 in progress)*: Automated triage of prompt injection attacks with an orchestrator agent, RAG, and human review for the highest-risk cases. In collaboration with Carolina Pinheiro.
 - **[API Performance Challenge](https://github.com/vinitomasi/desafio-performance-api/tree/main/Vaga%20-%20Est%C3%A1gio%20Pesquisa%20e%20Inova%C3%A7%C3%A3o%202026)**: Ten measured optimization rounds on a Node.js and PostgreSQL API, using indexes, N+1 removal, materialized views, and Redis caching. Under the same load test, throughput rose from 2.76 to 60.17 req/s and p95 latency fell from 21.9 s to 0.9 s.
 - **OmniSER LLM Controller** *(private repository)*: Smart API gateway and routing controller built with Python, FastAPI, and Groq LLM (Llama 3) for interoperable data orchestration in the OmniSER research project.
 - **[Java Shopping Project](https://github.com/vinitomasi/Java-ProjetoShopping)**: Object-oriented Java project from my degree, modeling a shopping mall and its stores in four stages.
